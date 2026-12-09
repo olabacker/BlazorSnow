@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Razor">
 
     <PropertyGroup>
-        <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+        <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
         <PackageReleaseNotes>update tfms</PackageReleaseNotes>
         <PackageProjectUrl>https://github.com/olabacker/BlazorSnow</PackageProjectUrl>
         <RepositoryUrl>https://github.com/olabacker/BlazorSnow</RepositoryUrl>
@@ -25,13 +25,16 @@
     </ItemGroup>
 
     <ItemGroup Condition=" '$(TargetFramework)' == 'net8.0' ">
-        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.10" />
+        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="8.0.34" />
     </ItemGroup>
     <ItemGroup Condition=" '$(TargetFramework)' == 'net9.0' ">
-        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.10" />
+        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="9.0.23" />
     </ItemGroup>
     <ItemGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
-        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.10" />
+        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
+    </ItemGroup>
+    <ItemGroup Condition=" '$(TargetFramework)' == 'net11.0' ">
+        <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
     </ItemGroup>
     
     <ItemGroup>
