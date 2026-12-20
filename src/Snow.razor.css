@@ -6,6 +6,7 @@
     border-radius: 50%;
     z-index: 9999;
     overflow: hidden;
+    pointer-events: none;
 }
 
 .snow:nth-child(1) {
